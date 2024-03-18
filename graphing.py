@@ -108,7 +108,7 @@ for value in lambda_search_space:
         y_pred = gam.predict(x_test.reshape((-1, 1)))
 
         mse = mean_squared_error(y_test, y_pred)
-        mse_values.append(mse)
+     mse_values.append(mse)
 
     avg_mse = np.mean(mse_values)
     print("Average MSE:", avg_mse)
