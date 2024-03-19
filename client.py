@@ -40,7 +40,7 @@ if not os.path.exists(path):
     os.makedirs(path)
 
 #Cultivate Data for Select Stocks
-for ticker in ["JPM"]:
+for ticker in ["AAPL"]:
     print(ticker)
 
     minute_data = []
